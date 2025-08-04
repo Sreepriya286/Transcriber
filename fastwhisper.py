@@ -42,6 +42,7 @@ def create_json_file(result):
     return json.dumps(result, ensure_ascii=False, indent=4)
 
 def main():
+    st.image("logo.png", width=150)
     st.title("🎙 Whisper Audio Transcription (CPU Mode)")
     st.markdown("Upload your audio or video file and get accurate transcription using Faster-Whisper (CPU-Only)")
 
@@ -189,4 +190,5 @@ def main():
         st.info("👆 Please upload an audio or video file to start transcription.")
 
 if __name__ == "__main__":
+
     main()
